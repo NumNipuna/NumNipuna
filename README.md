@@ -43,6 +43,6 @@ A linear programming model for planning poultry production under real operationa
 
 ## Contact
 
-Portfolio: [nipuna-portfolio-rose.vercel.app](https://nipuna-portfolio-rose.vercel.app/)  
+Portfolio: [nipuna-portfolio-rose.vercel.app](https://nipuna-portfolio-pi.vercel.app/)  
 LinkedIn: [linkedin.com/in/nipuna-bandara-630266255](https://linkedin.com/in/nipuna-bandara-630266255/)  
 Email: [charukab81@gmail.com](mailto:charukab81@gmail.com)
