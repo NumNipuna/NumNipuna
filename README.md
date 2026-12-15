@@ -27,8 +27,8 @@ Right now I'm learning PySpark and the basics of data engineering.
 **Sales Analytics Dashboard**  
 A dashboard for tracking sales performance and spotting trends across products and time periods.
 
-**Operations Management Portal**  
-A web portal for managing day-to-day operational records and tasks in one place.
+**Extension Department KPI Automation**  
+A web portal for managing day-to-day operational records, tasks and KPI tracking in one place.
 
 **Job Description Tracking Dashboard**  
 A dashboard for keeping job descriptions organized and tracking their status.
