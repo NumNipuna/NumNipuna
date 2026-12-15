@@ -13,7 +13,7 @@ I'm mainly interested in data analytics, business intelligence, data engineering
 **Programming:** Python, R, SQL, MATLAB  
 **Data analysis:** Pandas, NumPy  
 **Visualization:** Power BI, Plotly, Matplotlib  
-**Databases:** MySQL, Supabase, Firebase  
+**Databases:** MySQL, Supabase 
 **Tools:** Microsoft Excel, VBA, Streamlit, Git, GitHub  
 
 Right now I'm learning PySpark and the basics of data engineering.
