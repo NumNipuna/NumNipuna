@@ -30,14 +30,16 @@ A dashboard for tracking sales performance and spotting trends across products a
 **Extension Department KPI Automation**  
 A web portal for managing day-to-day operational records, tasks and KPI tracking in one place.
 
-**Job Description Tracking Dashboard**  
-A dashboard for keeping job descriptions organized and tracking their status.
-
 **Cash Balance Automation**  
 Automates the preparation of cash balance reports to cut down on manual work and errors.
 
 **Poultry Production Optimization (Linear Programming)**  
 A linear programming model for planning poultry production under real operational constraints.
+
+**Job Description Tracking Dashboard**  
+A dashboard for keeping job descriptions organized and tracking their status.
+
+
 
 ---
 
